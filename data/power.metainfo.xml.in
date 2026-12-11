@@ -29,6 +29,18 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="9.0.0" date="2026-12-07" urgency="medium">
+      <description>
+        <p>Minor updates:</p>
+        <ul>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/settings-power/issues/285">Show Percentage in Panel Toggle is large</issue>
+      </issues>
+    </release>
+
     <release version="8.1.0" date="2025-10-17" urgency="medium">
       <description>
         <p>Minor updates:</p>
