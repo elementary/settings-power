@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-09 20:23+0000\n"
+"POT-Creation-Date: 2026-12-14 18:43+0000\n"
 "PO-Revision-Date: 2024-06-17 02:16+0000\n"
 "Last-Translator: Italo Felipe Capasso Ballesteros <edwood.grant@gmail.com>\n"
 "Language-Team: Spanish <https://l10n.elementary.io/projects/switchboard/"
@@ -34,54 +34,56 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/power.metainfo.xml.in:34 data/power.metainfo.xml.in:47
-#: data/power.metainfo.xml.in:66 data/power.metainfo.xml.in:79
-#: data/power.metainfo.xml.in:89
+#: data/power.metainfo.xml.in:59 data/power.metainfo.xml.in:72
+#: data/power.metainfo.xml.in:91 data/power.metainfo.xml.in:104
+#: data/power.metainfo.xml.in:114
 msgid "Minor updates:"
 msgstr "Actualizaciones menores:"
 
-#: data/power.metainfo.xml.in:36 data/power.metainfo.xml.in:50
-#: data/power.metainfo.xml.in:68 data/power.metainfo.xml.in:82
-#: data/power.metainfo.xml.in:93 data/power.metainfo.xml.in:101
+#: data/power.metainfo.xml.in:36 data/power.metainfo.xml.in:49
+#: data/power.metainfo.xml.in:61 data/power.metainfo.xml.in:75
+#: data/power.metainfo.xml.in:93 data/power.metainfo.xml.in:107
+#: data/power.metainfo.xml.in:118 data/power.metainfo.xml.in:126
 msgid "Updated translations"
 msgstr "Traducciones actualizadas"
 
-#: data/power.metainfo.xml.in:43 data/power.metainfo.xml.in:62
-#: data/power.metainfo.xml.in:75
+#: data/power.metainfo.xml.in:68 data/power.metainfo.xml.in:87
+#: data/power.metainfo.xml.in:100
 msgid "New features:"
 msgstr "Nuevas características:"
 
-#: data/power.metainfo.xml.in:45
+#: data/power.metainfo.xml.in:70
 msgid "Show computer batteries and batteries for connected devices"
 msgstr "Ahora se muestran baterías de computadoras y dispositivos conectados"
 
-#: data/power.metainfo.xml.in:49
+#: data/power.metainfo.xml.in:74
 msgid "Fix a potential freeze when getting advanced permissions"
 msgstr "Se corrigió un posible bloqueo al obtener permisos avanzados"
 
-#: data/power.metainfo.xml.in:64
+#: data/power.metainfo.xml.in:89
 msgid "Add power profile management"
 msgstr "Ahora se puede gestionar energía mediante perfiles"
 
-#: data/power.metainfo.xml.in:77
+#: data/power.metainfo.xml.in:102
 msgid "Add toggle for showing battery percentage in Panel"
 msgstr ""
 "Se agregó un botón para poder mostrar el porcentaje de la batería en el Panel"
 
-#: data/power.metainfo.xml.in:81
+#: data/power.metainfo.xml.in:106
 msgid "Fix a potential issue with resuming from sleep"
 msgstr "Se corrigió un posible problema al resumir de un reposo"
 
-#: data/power.metainfo.xml.in:91
+#: data/power.metainfo.xml.in:116
 msgid "Change lid settings without restarting"
 msgstr "Se pueden cambiar el comportamiento de la tapa sin tener que reiniciar"
 
-#: data/power.metainfo.xml.in:92
+#: data/power.metainfo.xml.in:117
 msgid "Show in search results for \"sleep\" and \"timeout\""
 msgstr ""
 "Ahora aparece en los resultados de búsqueda al buscar «reposo» y «tiempo de "
 "espera»"
 
-#: data/power.metainfo.xml.in:100
+#: data/power.metainfo.xml.in:125
 msgid "Fix potential freeze when changing settings from multiple panes"
 msgstr ""
 "Se corrigió un posible bloqueo al modificar opciones de diversos paneles"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-09 20:23+0000\n"
+"POT-Creation-Date: 2026-12-14 18:43+0000\n"
 "PO-Revision-Date: 2025-08-30 22:55+0000\n"
 "Last-Translator: Ryo Nakano <ryonakaknock3@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.elementaryos.org/projects/settings/"
@@ -32,51 +32,53 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/power.metainfo.xml.in:34 data/power.metainfo.xml.in:47
-#: data/power.metainfo.xml.in:66 data/power.metainfo.xml.in:79
-#: data/power.metainfo.xml.in:89
+#: data/power.metainfo.xml.in:59 data/power.metainfo.xml.in:72
+#: data/power.metainfo.xml.in:91 data/power.metainfo.xml.in:104
+#: data/power.metainfo.xml.in:114
 msgid "Minor updates:"
 msgstr "マイナーアップデート:"
 
-#: data/power.metainfo.xml.in:36 data/power.metainfo.xml.in:50
-#: data/power.metainfo.xml.in:68 data/power.metainfo.xml.in:82
-#: data/power.metainfo.xml.in:93 data/power.metainfo.xml.in:101
+#: data/power.metainfo.xml.in:36 data/power.metainfo.xml.in:49
+#: data/power.metainfo.xml.in:61 data/power.metainfo.xml.in:75
+#: data/power.metainfo.xml.in:93 data/power.metainfo.xml.in:107
+#: data/power.metainfo.xml.in:118 data/power.metainfo.xml.in:126
 msgid "Updated translations"
 msgstr "翻訳の更新"
 
-#: data/power.metainfo.xml.in:43 data/power.metainfo.xml.in:62
-#: data/power.metainfo.xml.in:75
+#: data/power.metainfo.xml.in:68 data/power.metainfo.xml.in:87
+#: data/power.metainfo.xml.in:100
 msgid "New features:"
 msgstr "新機能:"
 
-#: data/power.metainfo.xml.in:45
+#: data/power.metainfo.xml.in:70
 msgid "Show computer batteries and batteries for connected devices"
 msgstr "コンピューターと接続済みデバイスのバッテリーを表示する機能を追加"
 
-#: data/power.metainfo.xml.in:49
+#: data/power.metainfo.xml.in:74
 msgid "Fix a potential freeze when getting advanced permissions"
 msgstr "高度な権限を取得する際にフリーズすることがある不具合を修正"
 
-#: data/power.metainfo.xml.in:64
+#: data/power.metainfo.xml.in:89
 msgid "Add power profile management"
 msgstr "電源プランの管理機能を追加"
 
-#: data/power.metainfo.xml.in:77
+#: data/power.metainfo.xml.in:102
 msgid "Add toggle for showing battery percentage in Panel"
 msgstr "パネルにバッテリー残量割合の表示/非表示を切り替えるスイッチを追加"
 
-#: data/power.metainfo.xml.in:81
+#: data/power.metainfo.xml.in:106
 msgid "Fix a potential issue with resuming from sleep"
 msgstr "スリープからの復帰時に発生することがある不具合を修正"
 
-#: data/power.metainfo.xml.in:91
+#: data/power.metainfo.xml.in:116
 msgid "Change lid settings without restarting"
 msgstr "蓋を閉じたときの動作設定を再起動せず変更できるように修正"
 
-#: data/power.metainfo.xml.in:92
+#: data/power.metainfo.xml.in:117
 msgid "Show in search results for \"sleep\" and \"timeout\""
 msgstr "\"スリープ\"や\"時間\"といった単語でプラグを検索できるように変更"
 
-#: data/power.metainfo.xml.in:100
+#: data/power.metainfo.xml.in:125
 msgid "Fix potential freeze when changing settings from multiple panes"
 msgstr "複数のペインから設定を変更した際にフリーズすることがある不具合を修正"
 
