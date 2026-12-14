@@ -38,6 +38,7 @@
       </description>
       <issues>
         <issue url="https://github.com/elementary/settings-power/issues/285">Show Percentage in Panel Toggle is large</issue>
+        <issue url="https://github.com/elementary/settings-power/issues/300">The brightness slider doesn't work</issue>
       </issues>
     </release>
 
