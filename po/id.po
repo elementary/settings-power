@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-09 20:23+0000\n"
+"POT-Creation-Date: 2026-12-14 18:43+0000\n"
 "PO-Revision-Date: 2024-08-07 18:16+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://l10n.elementary.io/projects/switchboard/"
@@ -85,84 +85,78 @@ msgstr ""
 msgid "Unknown. Device may be locked."
 msgstr ""
 
-#: src/MainView.vala:49 src/Plug.vala:36
+#: src/MainView.vala:37 src/Plug.vala:36
 msgid "Power"
 msgstr "Daya"
 
-#: src/MainView.vala:94 src/Plug.vala:86
+#: src/MainView.vala:71 src/Plug.vala:86
 #, fuzzy
 #| msgid "Automatically adjust brightness:"
 msgid "Automatically Adjust Brightness"
 msgstr "Secara otomatis mengatur kecerahan:"
 
-#: src/MainView.vala:126 src/Plug.vala:91
-#, fuzzy
-#| msgid "Display brightness"
-msgid "Display Brightness"
-msgstr "Tampilkan kecerahan"
-
-#: src/MainView.vala:147
+#: src/MainView.vala:107
 msgid "Some changes will not take effect until you restart this computer"
 msgstr ""
 "Beberapa perubahan tidak akan berpengaruh sampai Anda memulai ulang komputer "
 "ini"
 
-#: src/MainView.vala:156 src/Plug.vala:92
+#: src/MainView.vala:116 src/Plug.vala:92
 msgid "Lid Close Behavior"
 msgstr ""
 
-#: src/MainView.vala:164 src/Plug.vala:93
+#: src/MainView.vala:124 src/Plug.vala:93
 msgid "Lid Close With External Display"
 msgstr ""
 
-#: src/MainView.vala:195 src/Plug.vala:88
+#: src/MainView.vala:155 src/Plug.vala:88
 #, fuzzy
 #| msgid "Inactive display off"
 msgid "Automatic Display Off"
 msgstr "Tampilan tidak aktif"
 
 #. FIXME: Virtual machines can only shutdown or do nothing. Tablets always suspend.
-#: src/MainView.vala:205 src/Widgets/LidCloseActionComboBox.vala:52
+#: src/MainView.vala:165 src/Widgets/LidCloseActionComboBox.vala:52
 msgid "Do nothing"
 msgstr "Jangan lakukan apapun"
 
-#: src/MainView.vala:206 src/Widgets/LidCloseActionComboBox.vala:48
+#: src/MainView.vala:166 src/Widgets/LidCloseActionComboBox.vala:48
 msgid "Suspend"
 msgstr "Suspensi"
 
-#: src/MainView.vala:207
+#: src/MainView.vala:167
 #, fuzzy
 #| msgid "Shutdown"
 msgid "Ask to shutdown"
 msgstr "Matikan"
 
-#: src/MainView.vala:212 src/Plug.vala:94
+#: src/MainView.vala:172 src/Plug.vala:94
 #, fuzzy
 #| msgid "Power button"
 msgid "Power Button Behavior"
 msgstr "Tombol daya"
 
-#: src/MainView.vala:226 src/MainView.vala:266 src/Plug.vala:95
+#: src/MainView.vala:186 src/MainView.vala:226 src/Plug.vala:95
 #, fuzzy
 #| msgid "Suspend when inactive for:"
 msgid "Suspend When Inactive For"
 msgstr "Tidur bila tidak aktif untuk:"
 
-#: src/MainView.vala:251
+#: src/MainView.vala:211
 msgid "Plugged In"
 msgstr "Tersambung ke Listrik"
 
-#: src/MainView.vala:297 src/Plug.vala:87
+#: src/MainView.vala:257 src/Plug.vala:87
 #, fuzzy
 #| msgid "Automatically adjust brightness:"
 msgid "Automatically Save Power"
 msgstr "Secara otomatis mengatur kecerahan:"
 
-#: src/MainView.vala:300
+#: src/MainView.vala:260
 msgid "Power Saver mode will be used when battery is low"
 msgstr ""
 
-#: src/MainView.vala:309
+#: src/MainView.vala:269
 msgid "On Battery"
 msgstr "Pada daya baterai"
 
@@ -182,11 +176,17 @@ msgstr "Pada daya baterai"
 msgid "Dim Display"
 msgstr "Tampilan dim"
 
+#: src/Plug.vala:91
+#, fuzzy
+#| msgid "Display brightness"
+msgid "Display Brightness"
+msgstr "Tampilkan kecerahan"
+
 #: src/Widgets/BatteryBox.vala:22
 msgid "Battery Levels"
 msgstr ""
 
-#: src/Widgets/BatteryBox.vala:30
+#: src/Widgets/BatteryBox.vala:31
 msgid "Show Percentage In Panel"
 msgstr ""
 
