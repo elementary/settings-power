@@ -17,7 +17,10 @@ Homepage: https://github.com/elementary/switchboard-plug-power
 
 Package: io.elementary.settings.power
 Architecture: any
-Depends: ${misc:Depends}, ${shlibs:Depends}
+Depends:
+  gala (>=9.0.0),
+  ${misc:Depends},
+  ${shlibs:Depends}
 Recommends: power-profiles-daemon
 Enhances: io.elementary.settings
 Description: Power plug for Switchboard
