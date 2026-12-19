@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-09 20:23+0000\n"
+"POT-Creation-Date: 2026-12-14 18:43+0000\n"
 "PO-Revision-Date: 2024-08-07 18:16+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: German <https://l10n.elementary.io/projects/switchboard/power-"
@@ -33,27 +33,29 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/power.metainfo.xml.in:34 data/power.metainfo.xml.in:47
-#: data/power.metainfo.xml.in:66 data/power.metainfo.xml.in:79
-#: data/power.metainfo.xml.in:89
+#: data/power.metainfo.xml.in:59 data/power.metainfo.xml.in:72
+#: data/power.metainfo.xml.in:91 data/power.metainfo.xml.in:104
+#: data/power.metainfo.xml.in:114
 msgid "Minor updates:"
 msgstr "Kleinere Aktualisierungen:"
 
-#: data/power.metainfo.xml.in:36 data/power.metainfo.xml.in:50
-#: data/power.metainfo.xml.in:68 data/power.metainfo.xml.in:82
-#: data/power.metainfo.xml.in:93 data/power.metainfo.xml.in:101
+#: data/power.metainfo.xml.in:36 data/power.metainfo.xml.in:49
+#: data/power.metainfo.xml.in:61 data/power.metainfo.xml.in:75
+#: data/power.metainfo.xml.in:93 data/power.metainfo.xml.in:107
+#: data/power.metainfo.xml.in:118 data/power.metainfo.xml.in:126
 msgid "Updated translations"
 msgstr "Aktualisierte Übersetzungen"
 
-#: data/power.metainfo.xml.in:43 data/power.metainfo.xml.in:62
-#: data/power.metainfo.xml.in:75
+#: data/power.metainfo.xml.in:68 data/power.metainfo.xml.in:87
+#: data/power.metainfo.xml.in:100
 msgid "New features:"
 msgstr "Neue Funktionen:"
 
-#: data/power.metainfo.xml.in:45
+#: data/power.metainfo.xml.in:70
 msgid "Show computer batteries and batteries for connected devices"
 msgstr ""
 
-#: data/power.metainfo.xml.in:49
+#: data/power.metainfo.xml.in:74
 #, fuzzy
 #| msgid "Fix potential freeze when changing settings from multiple panes"
 msgid "Fix a potential freeze when getting advanced permissions"
@@ -61,28 +63,28 @@ msgstr ""
 "Mögliches Einfrieren verhindert, das beim Ändern von Einstellungen auf "
 "mehreren Reitern auftrat"
 
-#: data/power.metainfo.xml.in:64
+#: data/power.metainfo.xml.in:89
 msgid "Add power profile management"
 msgstr "Verwaltung von Leistungsprofilen hinzufügen"
 
-#: data/power.metainfo.xml.in:77
+#: data/power.metainfo.xml.in:102
 msgid "Add toggle for showing battery percentage in Panel"
 msgstr "Schalter für Batterieanzeige in Prozent im Panel hinzugefügt"
 
-#: data/power.metainfo.xml.in:81
+#: data/power.metainfo.xml.in:106
 msgid "Fix a potential issue with resuming from sleep"
 msgstr "Behebt einen Fehler beim Aufwachen aus dem Standby"
 
-#: data/power.metainfo.xml.in:91
+#: data/power.metainfo.xml.in:116
 msgid "Change lid settings without restarting"
 msgstr "Klappeneinstellungen ohne Neustart ändern"
 
-#: data/power.metainfo.xml.in:92
+#: data/power.metainfo.xml.in:117
 msgid "Show in search results for \"sleep\" and \"timeout\""
 msgstr ""
 "Zeige in Suchergebnissen für \"Bereitschaftsmodus\" und \"Verzögerung\""
 
-#: data/power.metainfo.xml.in:100
+#: data/power.metainfo.xml.in:125
 msgid "Fix potential freeze when changing settings from multiple panes"
 msgstr ""
 "Mögliches Einfrieren verhindert, das beim Ändern von Einstellungen auf "

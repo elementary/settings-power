@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-09 20:23+0000\n"
+"POT-Creation-Date: 2026-12-14 18:43+0000\n"
 "PO-Revision-Date: 2026-12-01 19:06+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
@@ -32,50 +32,53 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/power.metainfo.xml.in:34 data/power.metainfo.xml.in:47
-#: data/power.metainfo.xml.in:66 data/power.metainfo.xml.in:79
-#: data/power.metainfo.xml.in:89
+#: data/power.metainfo.xml.in:59 data/power.metainfo.xml.in:72
+#: data/power.metainfo.xml.in:91 data/power.metainfo.xml.in:104
+#: data/power.metainfo.xml.in:114
 msgid "Minor updates:"
 msgstr "Փոքր թարմացումներ՝"
 
-#: data/power.metainfo.xml.in:36 data/power.metainfo.xml.in:50
-#: data/power.metainfo.xml.in:68 data/power.metainfo.xml.in:82
-#: data/power.metainfo.xml.in:93 data/power.metainfo.xml.in:101
+#: data/power.metainfo.xml.in:36 data/power.metainfo.xml.in:49
+#: data/power.metainfo.xml.in:61 data/power.metainfo.xml.in:75
+#: data/power.metainfo.xml.in:93 data/power.metainfo.xml.in:107
+#: data/power.metainfo.xml.in:118 data/power.metainfo.xml.in:126
 msgid "Updated translations"
 msgstr "Թարմացված թարգմանություններ"
 
-#: data/power.metainfo.xml.in:43 data/power.metainfo.xml.in:62
-#: data/power.metainfo.xml.in:75
+#: data/power.metainfo.xml.in:68 data/power.metainfo.xml.in:87
+#: data/power.metainfo.xml.in:100
 msgid "New features:"
 msgstr "Նոր հնարավորություններ՝"
 
-#: data/power.metainfo.xml.in:45
+#: data/power.metainfo.xml.in:70
 msgid "Show computer batteries and batteries for connected devices"
 msgstr "Ավելացվել է համակարգչի և միացված սարքերի մարտկոցների ցուցադրում"
 
-#: data/power.metainfo.xml.in:49
+#: data/power.metainfo.xml.in:74
 msgid "Fix a potential freeze when getting advanced permissions"
 msgstr "Շտկվել է հնարավոր սառեցումն ընդլայնված թույլտվություններ ստանալիս"
 
-#: data/power.metainfo.xml.in:64
+#: data/power.metainfo.xml.in:89
 msgid "Add power profile management"
 msgstr "Ավելացվել է սնուցման պրոֆիլների կառավարում"
 
-#: data/power.metainfo.xml.in:77
+#: data/power.metainfo.xml.in:102
 msgid "Add toggle for showing battery percentage in Panel"
 msgstr "Ավելացվել է վահանակի վրա մարտկոցի տոկոսի ցուցադրման փոխարկիչ"
 
-#: data/power.metainfo.xml.in:81
+#: data/power.metainfo.xml.in:106
 msgid "Fix a potential issue with resuming from sleep"
 msgstr "Շտկվել է քնի ռեժիմից արթնանալու հետ կապված հնարավոր խնդիրը"
 
-#: data/power.metainfo.xml.in:91
+#: data/power.metainfo.xml.in:116
 msgid "Change lid settings without restarting"
 msgstr "Ապահովվել է կափարիչի կարգավորումների փոփոխումն առանց վերագործարկման"
 
-#: data/power.metainfo.xml.in:92
+#: data/power.metainfo.xml.in:117
 msgid "Show in search results for \"sleep\" and \"timeout\""
 msgstr "Ապահովվել է ցուցադրումը «sleep» և «timeout» որոնումների արդյունքներում"
 
-#: data/power.metainfo.xml.in:100
+#: data/power.metainfo.xml.in:125
 msgid "Fix potential freeze when changing settings from multiple panes"
-msgstr "Շտկվել է հնարավոր սառեցումը մի քանի վահանակներից կարգավորումներ փոխելիս"
+msgstr ""
+"Շտկվել է հնարավոր սառեցումը մի քանի վահանակներից կարգավորումներ փոխելիս"

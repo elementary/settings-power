@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-09 20:23+0000\n"
+"POT-Creation-Date: 2026-12-14 18:43+0000\n"
 "PO-Revision-Date: 2025-10-11 07:55+0000\n"
 "Last-Translator: David M <rbndavid@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.elementaryos.org/projects/settings/"
@@ -86,68 +86,64 @@ msgstr "Plena"
 msgid "Unknown. Device may be locked."
 msgstr "Desconegut. El dispositiu pot estar blocat."
 
-#: src/MainView.vala:49 src/Plug.vala:36
+#: src/MainView.vala:37 src/Plug.vala:36
 msgid "Power"
 msgstr "Energia"
 
-#: src/MainView.vala:94 src/Plug.vala:86
+#: src/MainView.vala:71 src/Plug.vala:86
 msgid "Automatically Adjust Brightness"
 msgstr "Ajusta automàticament la brillantor"
 
-#: src/MainView.vala:126 src/Plug.vala:91
-msgid "Display Brightness"
-msgstr "Brillantor de la pantalla"
-
-#: src/MainView.vala:147
+#: src/MainView.vala:107
 msgid "Some changes will not take effect until you restart this computer"
 msgstr "Alguns canvis no tindran efecte fins que reinicieu l'ordinador."
 
-#: src/MainView.vala:156 src/Plug.vala:92
+#: src/MainView.vala:116 src/Plug.vala:92
 msgid "Lid Close Behavior"
 msgstr "Comportament pel tancament de la tapa"
 
-#: src/MainView.vala:164 src/Plug.vala:93
+#: src/MainView.vala:124 src/Plug.vala:93
 msgid "Lid Close With External Display"
 msgstr "Tancament de la tapa amb una pantalla externa"
 
-#: src/MainView.vala:195 src/Plug.vala:88
+#: src/MainView.vala:155 src/Plug.vala:88
 msgid "Automatic Display Off"
 msgstr "Apaga la pantalla automàticament"
 
 #. FIXME: Virtual machines can only shutdown or do nothing. Tablets always suspend.
-#: src/MainView.vala:205 src/Widgets/LidCloseActionComboBox.vala:52
+#: src/MainView.vala:165 src/Widgets/LidCloseActionComboBox.vala:52
 msgid "Do nothing"
 msgstr "No facis res"
 
-#: src/MainView.vala:206 src/Widgets/LidCloseActionComboBox.vala:48
+#: src/MainView.vala:166 src/Widgets/LidCloseActionComboBox.vala:48
 msgid "Suspend"
 msgstr "Suspèn"
 
-#: src/MainView.vala:207
+#: src/MainView.vala:167
 msgid "Ask to shutdown"
 msgstr "Demana l'aturada"
 
-#: src/MainView.vala:212 src/Plug.vala:94
+#: src/MainView.vala:172 src/Plug.vala:94
 msgid "Power Button Behavior"
 msgstr "Comportament del botó d'engegada"
 
-#: src/MainView.vala:226 src/MainView.vala:266 src/Plug.vala:95
+#: src/MainView.vala:186 src/MainView.vala:226 src/Plug.vala:95
 msgid "Suspend When Inactive For"
 msgstr "Posa't en suspensió quan estiguis inactiu durant..."
 
-#: src/MainView.vala:251
+#: src/MainView.vala:211
 msgid "Plugged In"
 msgstr "Endollat"
 
-#: src/MainView.vala:297 src/Plug.vala:87
+#: src/MainView.vala:257 src/Plug.vala:87
 msgid "Automatically Save Power"
 msgstr "Estalvia bateria automàticament"
 
-#: src/MainView.vala:300
+#: src/MainView.vala:260
 msgid "Power Saver mode will be used when battery is low"
 msgstr "L'estalvi de bateria s'usarà quan la bateria estigui baixa."
 
-#: src/MainView.vala:309
+#: src/MainView.vala:269
 msgid "On Battery"
 msgstr "Amb la bateria"
 
@@ -165,11 +161,15 @@ msgstr "Nivell de la bateria"
 msgid "Dim Display"
 msgstr "Atenua la pantalla"
 
+#: src/Plug.vala:91
+msgid "Display Brightness"
+msgstr "Brillantor de la pantalla"
+
 #: src/Widgets/BatteryBox.vala:22
 msgid "Battery Levels"
 msgstr "Nivells de bateria"
 
-#: src/Widgets/BatteryBox.vala:30
+#: src/Widgets/BatteryBox.vala:31
 msgid "Show Percentage In Panel"
 msgstr "Mostra el percentatge de la bateria al plafó."
 

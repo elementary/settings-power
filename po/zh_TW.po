@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-09 20:23+0000\n"
+"POT-Creation-Date: 2026-12-14 18:43+0000\n"
 "PO-Revision-Date: 2025-11-30 18:55+0000\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -86,68 +86,64 @@ msgstr "已充飽"
 msgid "Unknown. Device may be locked."
 msgstr "未知。裝置可能已鎖定。"
 
-#: src/MainView.vala:49 src/Plug.vala:36
+#: src/MainView.vala:37 src/Plug.vala:36
 msgid "Power"
 msgstr "電源"
 
-#: src/MainView.vala:94 src/Plug.vala:86
+#: src/MainView.vala:71 src/Plug.vala:86
 msgid "Automatically Adjust Brightness"
 msgstr "自動調整亮度"
 
-#: src/MainView.vala:126 src/Plug.vala:91
-msgid "Display Brightness"
-msgstr "顯示器亮度"
-
-#: src/MainView.vala:147
+#: src/MainView.vala:107
 msgid "Some changes will not take effect until you restart this computer"
 msgstr "有些更改在您重新啟動電腦之前還不會生效"
 
-#: src/MainView.vala:156 src/Plug.vala:92
+#: src/MainView.vala:116 src/Plug.vala:92
 msgid "Lid Close Behavior"
 msgstr "上蓋關閉行為"
 
-#: src/MainView.vala:164 src/Plug.vala:93
+#: src/MainView.vala:124 src/Plug.vala:93
 msgid "Lid Close With External Display"
 msgstr "上蓋關閉但有外部顯示器時"
 
-#: src/MainView.vala:195 src/Plug.vala:88
+#: src/MainView.vala:155 src/Plug.vala:88
 msgid "Automatic Display Off"
 msgstr "自動關閉顯示器"
 
 #. FIXME: Virtual machines can only shutdown or do nothing. Tablets always suspend.
-#: src/MainView.vala:205 src/Widgets/LidCloseActionComboBox.vala:52
+#: src/MainView.vala:165 src/Widgets/LidCloseActionComboBox.vala:52
 msgid "Do nothing"
 msgstr "不做處理"
 
-#: src/MainView.vala:206 src/Widgets/LidCloseActionComboBox.vala:48
+#: src/MainView.vala:166 src/Widgets/LidCloseActionComboBox.vala:48
 msgid "Suspend"
 msgstr "暫停"
 
-#: src/MainView.vala:207
+#: src/MainView.vala:167
 msgid "Ask to shutdown"
 msgstr "關機前詢問"
 
-#: src/MainView.vala:212 src/Plug.vala:94
+#: src/MainView.vala:172 src/Plug.vala:94
 msgid "Power Button Behavior"
 msgstr "電源按鈕動作"
 
-#: src/MainView.vala:226 src/MainView.vala:266 src/Plug.vala:95
+#: src/MainView.vala:186 src/MainView.vala:226 src/Plug.vala:95
 msgid "Suspend When Inactive For"
 msgstr "電腦暫停前的不使用時間"
 
-#: src/MainView.vala:251
+#: src/MainView.vala:211
 msgid "Plugged In"
 msgstr "插入電源線"
 
-#: src/MainView.vala:297 src/Plug.vala:87
+#: src/MainView.vala:257 src/Plug.vala:87
 msgid "Automatically Save Power"
 msgstr "自動降低電力消耗"
 
-#: src/MainView.vala:300
+#: src/MainView.vala:260
 msgid "Power Saver mode will be used when battery is low"
 msgstr "電池電量不足時使用省電模式"
 
-#: src/MainView.vala:309
+#: src/MainView.vala:269
 msgid "On Battery"
 msgstr "使用電池"
 
@@ -163,11 +159,15 @@ msgstr "電池電量"
 msgid "Dim Display"
 msgstr "調暗顯示器"
 
+#: src/Plug.vala:91
+msgid "Display Brightness"
+msgstr "顯示器亮度"
+
 #: src/Widgets/BatteryBox.vala:22
 msgid "Battery Levels"
 msgstr "電量"
 
-#: src/Widgets/BatteryBox.vala:30
+#: src/Widgets/BatteryBox.vala:31
 msgid "Show Percentage In Panel"
 msgstr "在面板上顯示百分比"
 
