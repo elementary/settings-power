@@ -1,35 +1,27 @@
-This work was packaged for Debian by:
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: io.elementary.settings.power
+Source: https://github.com/elementary/settings-power
 
-    Cody Garver <cody@elementaryos.org> on Wed, 26 Sep 2012 01:54:58 -0500
+Files: *
+Copyright: 2012 Chris Triantafillis <christriant1995@gmail.com>
+           2011 Sergey "Shnatsel" Davidoff <shnatsel@gmail.com>
+           2011 Cody Garver <cody@elementaryos.org>
+           2027 elementary, Inc. <builds@elementary.io>
+License: GPL-2.0+
 
-Upstream Author(s):
-
-    Chris Triantafillis <christriant1995@gmail.com>
-
-Copyright:
-
-    Copyright (C) 2012 Chris Triantafillis
-
-License:
-
-    This program is free software: you can redistribute it and/or modify
-    it under the terms of the GNU General Public License as published by
-    the Free Software Foundation, either version 3 of the License, or
-    (at your option) any later version.
-
-    This package is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU General Public License for more details.
-
-    You should have received a copy of the GNU General Public License
-    along with this program. If not, see <http://www.gnu.org/licenses/>.
-
-On Debian systems, the complete text of the GNU General
-Public License version 3 can be found in "/usr/share/common-licenses/GPL-3".
-
-The Debian packaging is:
-
-    Copyright (C) 2011 Sergey "Shnatsel" Davidoff <shnatsel@gmail.com>
-
-and is licensed under the GPL version 3, see above.
+License: GPL-2.0+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <https://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU General
+ Public License version 2 can be found in "/usr/share/common-licenses/GPL-2".
